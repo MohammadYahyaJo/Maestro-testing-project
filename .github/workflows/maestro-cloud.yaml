@@ -9,11 +9,12 @@ jobs:
     name: Run flows on Maestro cloud  
     runs-on: ubuntu-latest 
     timeout-minutes: 45
+
     steps: 
      - uses: actions/checkout@v4 
      - name: Fetch the app under test 
        env:
           APP_APK_URL: https://github.com/MohammadYahyaJo/Maestro-testing-project/releases/download/Production/QAcart-Todo.apk
        run: |
-        curl -sSL --fail "$APP_APK_URL" -o app-releases.apk
-        ls -lh app-releases.apk
+          curl -sSL --fail "$APP_APK_URL" -o app-releases.apk
+          ls -lh app-releases.apk
