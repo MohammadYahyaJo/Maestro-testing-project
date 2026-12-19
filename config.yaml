@@ -1,0 +1,16 @@
+flows: 
+ - "tests/**"
+executionOrder:
+  continueOnFailure: true
+  flowsOrder:
+    - LogInTest
+platform:
+  android:
+    disableAnimations: true
+  ios:
+    disableAnimations: true
+
+
+
+
+#maestro test --include-tags smoke
