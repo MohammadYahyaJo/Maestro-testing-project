@@ -19,7 +19,7 @@ jobs:
           curl -sSL --fail "$APP_APK_URL" -o app-releases.apk
           ls -lh app-releases.apk
 
-        -name: Run Maestro TCs
+          name: Run Maestro TCs
           uses: mobile-dev-inc/actions-maestro-cloud@v3.o.1
             with:
               api-key: "${{secrets.MAESTRO_API_KEY}}"
