@@ -6,7 +6,7 @@ appId: com.qacart.todo_app
 
 - runFlow:
     label: "Login Flow"
-    file: "../../Flows/auth/login-flow.yaml"
+    file: "../../flows/auth/login-flow.yaml"
     env:
       EMAIL: "user@qacart.com"
       PASSWORD: "Test@1234"

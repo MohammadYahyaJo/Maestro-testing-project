@@ -1,6 +1,6 @@
 appId: com.qacart.todo_app
 ---
-- runScript: "../../scripts/util.js"
+- runScript: "../../scripts/Util.js"
 - tapOn:
     id: "auth_toggle_mode_button"
 - tapOn:
