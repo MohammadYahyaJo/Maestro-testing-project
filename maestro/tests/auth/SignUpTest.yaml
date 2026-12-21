@@ -16,7 +16,7 @@ name: "test the register"
     index: 0
 - runFlow: 
     label: "Register Flow"
-    file: "../../Flows/auth/register-flow.yaml"
+    file: "../../flows/auth/register-flow.yaml"
     env: 
         #EMAIL : "Test@gmail.com"
         PASSWORD: "Test123"

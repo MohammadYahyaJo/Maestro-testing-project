@@ -4,7 +4,7 @@ appId: com.qacart.todo_app
     clearState: true
 - runFlow: 
     label: "Login Flow"
-    file: "../../Flows/auth/login-flow.yaml"
+    file: "../../flows/auth/login-flow.yaml"
 
     env: 
         EMAIL: "user@qacart.com"
@@ -24,7 +24,7 @@ appId: com.qacart.todo_app
         INDEX: "1"
 - runFlow: 
     label: "Add Third record flow"
-    file: "../../Flows/addrecords/addRecordsFlow.yaml"
+    file: "../../flows/addrecords/addRecordsFlow.yaml"
     env: 
         RECORD: "Third One"
         INDEX: "2"
