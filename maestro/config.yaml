@@ -1,5 +1,5 @@
-flows: 
- - "tests/**"
+flows:
+  - "tests/**"
 
 
 platform:
